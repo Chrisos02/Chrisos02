@@ -57,7 +57,7 @@ På GitHub dokumenterer jeg læringen min gjennom nettverkslabber, cybersikkerhe
 
 ## Prosjekter
 
-- **[Homelab](https://github.com/Chrisos02/Homelab)**
+- **[Active-Directory-Lab](https://github.com/Chrisos02/Homelab/tree/main/active-directory)**
 
 - **[CCNA labs](https://github.com/Chrisos02/ccna-labs)**
 
